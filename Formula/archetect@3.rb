@@ -1,23 +1,23 @@
 class ArchetectAT3 < Formula
   desc "Archetect"
   homepage "https://github.com/archetect/archetect"
-  version "3.6.4"
+  version "3.7.1"
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/archetect/archetect/releases/download/v3.6.4/archetect-v3.6.4-linux-x86_64.tar.gz"
-      sha256 "8dc729dcdd0efd5bf70f95787876b760a4579d1f03f0200eb3dacb29776510ba"
+      url "https://github.com/archetect/archetect/releases/download/v3.7.1/archetect-v3.7.1-linux-x86_64.tar.gz"
+      sha256 "14df010a77759847707be433f95165bd462b881baeaaa0051af282c618f8319b"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/archetect/archetect/releases/download/v3.6.4/archetect-v3.6.4-linux-arm64.tar.gz"
-      sha256 "8a7898f7aac63170609f39ecc8e1e973f152fd7dd6a7a90046e08eed3b52436b"
+      url "https://github.com/archetect/archetect/releases/download/v3.7.1/archetect-v3.7.1-linux-arm64.tar.gz"
+      sha256 "ad2f1722531039299bfd1f0bd27f26a023630c549f89ef92acad9f5a789b92eb"
     end
   end
 
   on_macos do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/archetect/archetect/releases/download/v3.6.4/archetect-v3.6.4-macos-arm64.tar.gz"
-      sha256 "0bc02c05bd64ea607146a3d5faf8a421a1e5ae806be6255dfdeee876a0046b56"
+      url "https://github.com/archetect/archetect/releases/download/v3.7.1/archetect-v3.7.1-macos-arm64.tar.gz"
+      sha256 "4f1e536ef2a3c82c485e585d413c2ae19867b416f402a04521f46c6b5d9155c7"
     end
   end
 
